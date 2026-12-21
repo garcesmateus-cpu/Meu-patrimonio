@@ -1,0 +1,37 @@
+MEU PATRIMÔNIO 2.0 — PUBLICAÇÃO GRATUITA NO GITHUB PAGES
+
+ARQUIVOS
+- index.html: aplicativo completo
+- manifest.json, sw.js e ícones: instalação PWA e funcionamento offline básico
+
+COMO ATUALIZAR O SITE QUE VOCÊ JÁ PUBLICOU
+1. Antes de tudo, abra o aplicativo atual e vá em Início > Backup dos seus dados > Exportar backup.
+2. No GitHub, abra o repositório usado no GitHub Pages.
+3. Entre na pasta raiz (Code) e clique em Add file > Upload files.
+4. Extraia este ZIP no seu aparelho/computador e envie TODOS os arquivos desta pasta para a raiz do repositório.
+5. Se o GitHub perguntar, confirme a substituição dos arquivos com os mesmos nomes.
+6. Clique em Commit changes.
+7. Aguarde a publicação terminar em Settings > Pages.
+8. Abra o mesmo endereço do GitHub Pages. Se aparecer a versão antiga, feche a aba e abra novamente; no iPhone, pode ser necessário atualizar a página ou remover e adicionar o atalho depois de confirmar que a nova versão carregou.
+
+IMPORTANTE SOBRE SEUS DADOS
+- A versão 2.0 mantém o mesmo nome de banco IndexedDB (MeuPatrimonioDB), a mesma chave localStorage (meuPatrimonio_v3) e os campos antigos. Ao atualizar o MESMO site/endereço no MESMO navegador, os dados existentes devem continuar disponíveis.
+- Mesmo assim, exporte um backup antes de substituir os arquivos.
+- Se mudar o endereço, nome do repositório, domínio ou navegador, o armazenamento local não acompanha automaticamente. Use Restaurar backup no novo endereço.
+- Os dados financeiros ficam no armazenamento local do navegador; não são enviados para uma conta bancária ou servidor.
+
+NOVIDADES 2.0
+- Evolução mensal do patrimônio com gráfico e histórico de registros.
+- Lembrete visual para registrar o valor mensal; é possível atualizar novamente no mesmo mês.
+- Uma meta ativa por vez e histórico de conquistas.
+- Catálogo educativo: CDB, LCI, LCA, Tesouro Selic, Prefixado, IPCA+, Poupança, FIIs e Ações/ETFs.
+- Calculadora com investimento inicial, aportes mensais e prazo.
+- Consulta de referência CDI/Selic no Banco Central quando o serviço estiver acessível; se falhar, use taxa manual.
+- Estimativa simplificada de IR para CDB e Tesouro, com alerta de que IOF e condições específicas podem alterar o resultado.
+
+LIMITAÇÕES E CUIDADOS
+- A consulta automática usa a série pública do SGS do Banco Central; disponibilidade pode variar. A taxa CDI diária é anualizada matematicamente e é apenas referência, não promessa de retorno.
+- Para LCI/LCA, a simulação considera a regra geral de isenção de IR para pessoa física; confira sempre a legislação vigente e as condições do produto.
+- A calculadora é educativa. Não é recomendação de investimento, não considera todos os custos, taxas, spread, marcação a mercado, carência, liquidez ou regras particulares de cada título.
+- O simulador mantém a taxa constante e considera aportes no fim de cada mês. Produtos variáveis são cenários hipotéticos.
+- A versão não faz conexão com bancos/corretoras e não executa aplicações.
